@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArchiVision Studio - Cabinet d'Architecture d'Exception</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+    <custom-header></custom-header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center bg-gradient-to-br from-gray-900 to-blue-900 text-white overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <div class="relative z-10 text-center px-4 max-w-4xl">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">Rêvez. Créons. Réalisons.</h1>
+            <p class="text-xl md:text-2xl mb-8">Votre vision architecturale devient réalité entre nos mains expertes</p>
+            <a href="#portfolio" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-lg text-lg font-semibold transition duration-300 inline-flex items-center">
+                Découvrir nos projets
+                <i data-feather="arrow-down" class="ml-2"></i>
+            </a>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i data-feather="chevron-down" class="text-white"></i>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Notre Portfolio</h2>
+            <p class="text-xl text-center text-gray-600 mb-12 max-w-3xl mx-auto">Découvrez nos réalisations architecturales qui redéfinissent l'excellence et l'innovation</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+                    <img src="http://static.photos/architecture/1200x800/1" alt="Projet Résidence Moderne" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Résidence Lumière</h3>
+                        <p class="text-gray-600 mb-4">Une villa contemporaine intégrant parfaitement lumière naturelle et espaces de vie</p>
+                        <div class="flex items-center text-blue-600">
+                            <span>Voir les détails</span>
+                            <i data-feather="arrow-right" class="ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+                    <img src="http://static.photos/architecture/1200x800/2" alt="Projet Commercial" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Centre Commercial Éco</h3>
+                        <p class="text-gray-600 mb-4">Espace commercial durable avec intégration de technologies vertes innovantes</p>
+                        <div class="flex items-center text-blue-600">
+                            <span>Voir les détails</span>
+                            <i data-feather="arrow-right" class="ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+                    <img src="http://static.photos/architecture/1200x800/3" alt="Projet Culturel" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Musée Contemporain</h3>
+                        <p class="text-gray-600 mb-4">Architecture culturelle audacieuse célébrant l'art et l'innovation spatiale</p>
+                        <div class="flex items-center text-blue-600">
+                            <span>Voir les détails</span>
+                            <i data-feather="arrow-right" class="ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="portfolio.html" class="bg-gray-800 hover:bg-gray-900 text-white px-8 py-3 rounded-lg font-semibold transition duration-300">
+                    Voir tous les projets
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Nos Services</h2>
+            <p class="text-xl text-center text-gray-600 mb-12 max-w-3xl mx-auto">Une gamme complète de services architecturaux pour chaque phase de votre projet</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center p-6 rounded-xl bg-blue-50 transform transition duration-300 hover:scale-105">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="home" class="text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Conception Résidentielle</h3>
+                    <p class="text-gray-600">Maisons uniques et espaces de vie personnalisés qui reflètent votre style</p>
+                </div>
+
+                <div class="text-center p-6 rounded-xl bg-green-50 transform transition duration-300 hover:scale-105">
+                    <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="building" class="text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Architecture Commerciale</h3>
+                    <p class="text-gray-600">Espaces commerciaux fonctionnels et esthétiques qui optimisent l'expérience client</p>
+                </div>
+
+                <div class="text-center p-6 rounded-xl bg-purple-50 transform transition duration-300 hover:scale-105">
+                    <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="refresh-cw" class="text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Rénovation Durable</h3>
+                    <p class="text-gray-600">Transformation écologique des espaces existants avec technologies vertes</p>
+                </div>
+
+                <div class="text-center p-6 rounded-xl bg-orange-50 transform transition duration-300 hover:scale-105">
+                    <div class="w-16 h-16 bg-orange-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="award" class="text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Consulting Expert</h3>
+                    <p class="text-gray-600">Conseils stratégiques et accompagnement personnalisé pour vos projets complexes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Timeline -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Notre Processus Créatif</h2>
+            <p class="text-xl text-center text-gray-300 mb-12 max-w-3xl mx-auto">Un parcours structuré qui transforme votre vision en réalité architecturale</p>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="relative">
+                    <!-- Timeline line -->
+                    <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-blue-500"></div>
+                    
+                    <!-- Step 1 -->
+                    <div class="flex items-center mb-12">
+                        <div class="w-1/2 pr-8 text-right">
+                            <h3 class="text-2xl font-bold mb-2">Consultation Initiale</h3>
+                            <p class="text-gray-300">Échange approfondi pour comprendre votre vision, besoins et contraintes</p>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-500 rounded-full border-4 border-white relative z-10"></div>
+                        <div class="w-1/2 pl-8">
+                            <span class="bg-blue-500 text-white px-3 py-1 rounded-full text-sm">Étape 1</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="flex items-center mb-12">
+                        <div class="w-1/2 pr-8 text-right">
+                            <span class="bg-blue-500 text-white px-3 py-1 rounded-full text-sm">Étape 2</span>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-500 rounded-full border-4 border-white relative z-10"></div>
+                        <div class="w-1/2 pl-8">
+                            <h3 class="text-2xl font-bold mb-2">Conception Créative</h3>
+                            <p class="text-gray-300">Développement de concepts innovants et création des plans détaillés</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="flex items-center mb-12">
+                        <div class="w-1/2 pr-8 text-right">
+                            <h3 class="text-2xl font-bold mb-2">Précision Technique</h3>
+                            <p class="text-gray-300">Élaboration des documents techniques et coordination des ingénieurs</p>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-500 rounded-full border-4 border-white relative z-10"></div>
+                        <div class="w-1/2 pl-8">
+                            <span class="bg-blue-500 text-white px-3 py-1 rounded-full text-sm">Étape 3</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8 text-right">
+                            <span class="bg-blue-500 text-white px-3 py-1 rounded-full text-sm">Étape 4</span>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-500 rounded-full border-4 border-white relative z-10"></div>
+                        <div class="w-1/2 pl-8">
+                            <h3 class="text-2xl font-bold mb-2">Réalisation & Suivi</h3>
+                            <p class="text-gray-300">Supervision du chantier et garantie de la qualité jusqu'à la livraison</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Notre Équipe d'Experts</h2>
+            <p class="text-xl text-center text-gray-600 mb-12 max-w-3xl mx-auto">Des professionnels passionnés unis par l'excellence architecturale</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <img src="http://static.photos/people/400x400/1" alt="Marie Dubois" class="w-48 h-48 rounded-full mx-auto mb-4 object-cover shadow-lg">
+                    <h3 class="text-xl font-bold mb-1">Marie Dubois</h3>
+                    <p class="text-blue-600 mb-2">Architecte Principale</p>
+                    <p class="text-gray-600">20 ans d'expérience en conception durable et innovation spatiale</p>
+                </div>
+
+                <div class="text-center">
+                    <img src="http://static.photos/people/400x400/2" alt="Jean Martin" class="w-48 h-48 rounded-full mx-auto mb-4 object-cover shadow-lg">
+                    <h3 class="text-xl font-bold mb-1">Jean Martin</h3>
+                    <p class="text-blue-600 mb-2">Directeur Technique</p>
+                    <p class="text-gray-600">Expert en structures complexes et technologies de construction avancées</p>
+                </div>
+
+                <div class="text-center">
+                    <img src="http://static.photos/people/400x400/3" alt="Sophie Laurent" class="w-48 h-48 rounded-full mx-auto mb-4 object-cover shadow-lg">
+                    <h3 class="text-xl font-bold mb-1">Sophie Laurent</h3>
+                    <p class="text-blue-600 mb-2">Designer d'Intérieur</p>
+                    <p class="text-gray-600">Spécialiste en aménagement d'espaces et expérience utilisateur</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section
